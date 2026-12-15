@@ -14,15 +14,15 @@ x install blink
 
 ## Code insight
 
-Total: **103,718** lines of code across **454** files in the top 5 languages.
+Total: **105,217** lines of code across **464** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 77,305 | 8,755 | 5,645 | 276 |
-| CHeader | 19,068 | 2,359 | 1,308 | 103 |
-| Makefile | 2,644 | 172 | 284 | 19 |
-| AssemblyGAS | 2,609 | 218 | 421 | 47 |
-| Sh | 856 | 118 | 113 | 9 |
+| C | 78,489 | 8,958 | 5,741 | 283 |
+| CHeader | 19,081 | 2,359 | 1,309 | 103 |
+| AssemblyGAS | 2,888 | 232 | 465 | 50 |
+| Makefile | 2,659 | 174 | 285 | 19 |
+| Sh | 849 | 118 | 112 | 9 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **103,718** lines of code across **454** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.1.0` (2024-01-21)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 1
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **103,718** lines of code across **454** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 92 · **Open PRs**: 16 · **Closed issues**: 46 · **Open issues**: 44 · **Commits**: 670
+- **Releases**: 2 · **Merged PRs**: 92 · **Open PRs**: 16 · **Closed issues**: 46 · **Open issues**: 44 · **Commits**: 676
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 49 |
-| last60d | 2026-10-15 | 0 | 0 | 2 | 0 | 1 | 49 |
-| 90d | 2026-09-15 | 0 | 0 | 4 | 0 | 1 | 49 |
-| last180d | 2026-06-17 | 0 | 0 | 5 | 0 | 3 | 49 |
-| 360d | 2025-12-19 | 0 | 0 | 8 | 1 | 4 | 49 |
-| last720d | 2024-12-24 | 0 | 8 | 14 | 2 | 13 | 60 |
+| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 0 | 55 |
+| last60d | 2026-10-16 | 0 | 0 | 2 | 0 | 1 | 55 |
+| 90d | 2026-09-16 | 0 | 0 | 4 | 0 | 1 | 55 |
+| last180d | 2026-06-18 | 0 | 0 | 5 | 0 | 3 | 55 |
+| 360d | 2025-12-20 | 0 | 0 | 8 | 1 | 4 | 55 |
+| last720d | 2024-12-25 | 0 | 8 | 14 | 2 | 13 | 66 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for blink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:49:58Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:30:51Z._
