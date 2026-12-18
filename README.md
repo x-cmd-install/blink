@@ -32,7 +32,7 @@ Total: **105,217** lines of code across **464** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.1.0` (2024-01-21)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 1
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **105,217** lines of code across **464** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 92 · **Open PRs**: 16 · **Closed issues**: 46 · **Open issues**: 44 · **Commits**: 676
+- **Releases**: 2 · **Merged PRs**: 92 · **Open PRs**: 16 · **Closed issues**: 46 · **Open issues**: 44 · **Commits**: 677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 55 |
-| last60d | 2026-10-18 | 0 | 0 | 2 | 0 | 1 | 55 |
-| 90d | 2026-09-18 | 0 | 0 | 4 | 0 | 1 | 55 |
-| last180d | 2026-06-20 | 0 | 0 | 4 | 0 | 2 | 55 |
-| 360d | 2025-12-22 | 0 | 0 | 8 | 1 | 4 | 55 |
-| last720d | 2024-12-27 | 0 | 8 | 14 | 2 | 13 | 66 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 56 |
+| last60d | 2026-10-19 | 0 | 0 | 2 | 0 | 1 | 56 |
+| 90d | 2026-09-19 | 0 | 0 | 4 | 0 | 1 | 56 |
+| last180d | 2026-06-21 | 0 | 0 | 4 | 0 | 2 | 56 |
+| 360d | 2025-12-23 | 0 | 0 | 8 | 1 | 4 | 56 |
+| last720d | 2024-12-28 | 0 | 8 | 14 | 2 | 13 | 67 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for blink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:54:50Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:08:30Z._
